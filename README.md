@@ -12,7 +12,7 @@
 
 ## 🌐 Live Demo
 
-🔗 **Website:** [DigitalNova – Live](https://digital-nova-website.netlify.app/)
+🔗 **Website Live Link:** [DigitalNova – Live](https://digital-nova-website.netlify.app/)
 
 💻 **GitHub Repository:** [Digital-Nova](https://github.com/UfaqFatima786/Digital-Nova)
 
